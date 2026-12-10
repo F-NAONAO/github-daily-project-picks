@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF3D6">
+  <meta name="description" content="GitHub Daily：每天精选五个帮助普通人成长、提效和改善生活的开源项目。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23ffa53c'/%3E%3Ctext x='16' y='23' font-size='21' text-anchor='middle' fill='%23fff' font-family='Arial'%3EG%3C/text%3E%3C/svg%3E">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>GitHub Daily · 2026.12.10</title>
+  <style>
+:root{color-scheme:light;--ink:#4a3b20;--muted:#8b7a55;--muted-2:#a5946c;--line:rgba(255,255,255,.75);--line-strong:rgba(255,178,74,.7);--orange:#ff9d2e;--blue:#5fa8dc;--surface:rgba(255,255,255,.58);--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Microsoft YaHei","PingFang SC",sans-serif;font-family:var(--sans);color:var(--ink);background:#fff7e3;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{position:relative;margin:0;min-height:100vh;overflow-x:hidden;background:linear-gradient(180deg,#fff8e6 0%,#ffefc0 42%,#f7f2d6 62%,#d7ebf8 100%);color:var(--ink)}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(560px 420px at 12% 8%,rgba(255,176,64,.28),transparent 70%),radial-gradient(520px 460px at 92% 28%,rgba(122,196,240,.26),transparent 70%),radial-gradient(640px 380px at 50% 108%,rgba(255,205,110,.32),transparent 72%),radial-gradient(440px 320px at 80% 86%,rgba(140,205,245,.28),transparent 70%)}
+a{color:inherit}
+.masthead,.page{position:relative;z-index:1}
+.masthead{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,92px);border-bottom:1px solid rgba(255,255,255,.72);background:rgba(255,251,240,.62);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.045em;font-size:15px}
+.brand-mark{width:35px;height:35px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#ffd25e,#ffa53c);color:#fff;font-family:var(--sans);font-size:18px;font-weight:700;box-shadow:0 5px 20px rgba(255,165,60,.38),inset 0 1px 0 rgba(255,255,255,.55)}
+.brand small{display:block;color:#b39b62;font-size:9px;letter-spacing:.19em;font-weight:650;margin-top:3px}
+.mast-meta{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:11px}
+.mast-meta a{text-decoration:none;border:1px solid rgba(255,255,255,.85);border-radius:999px;padding:9px 13px;background:rgba(255,255,255,.5);transition:all .2s ease}
+.mast-meta a:hover{border-color:var(--line-strong);background:rgba(255,214,130,.4);color:#7a5c22}
+.page{max-width:1270px;margin:auto;padding:58px clamp(20px,6vw,92px) 62px}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:34px;align-items:end;padding:4px 0 36px;border-bottom:1px solid rgba(255,255,255,.8)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.12em;color:#a5721f;font-weight:650;border:1px solid rgba(255,255,255,.85);background:rgba(255,255,255,.5);border-radius:999px;padding:8px 12px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:#ffa53c;box-shadow:0 0 10px rgba(255,165,60,.8)}
+.hero h1{font-family:var(--sans);font-size:clamp(39px,5.6vw,66px);font-weight:650;letter-spacing:-.05em;line-height:1.12;margin:25px 0 19px;max-width:790px;text-wrap:balance}
+.hero h1 em{font-weight:650;color:#ff9d2e;font-style:normal;text-shadow:0 2px 0 rgba(255,255,255,.55);white-space:nowrap}
+.hero p{max-width:670px;font-size:14px;color:var(--muted);line-height:1.8;margin:0}
+.date-card{justify-self:end;text-align:right;padding:16px 18px 14px;border:1px solid rgba(255,255,255,.85);border-radius:18px;background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 16px 40px rgba(233,164,58,.2),inset 0 1px 0 rgba(255,255,255,.9)}
+.date-day{font-family:var(--sans);font-size:44px;font-weight:600;line-height:1;color:#ff9d2e;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.date-month{font-size:9px;letter-spacing:.14em;color:#a5946c;margin-top:9px}
+.date-card small{display:block;font-size:10px;color:#a5946c;margin-top:12px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:31px 0 16px}
+.section-head h2{font-family:var(--sans);font-weight:600;letter-spacing:-.045em;font-size:23px;margin:0}
+.section-head p{font-size:9px;letter-spacing:.12em;color:#a5946c;margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.project-card{position:relative;isolation:isolate;overflow:hidden;min-height:365px;padding:24px 25px 21px;background:rgba(255,255,255,.58);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border:1.5px solid rgba(255,255,255,.85);border-radius:22px;display:flex;flex-direction:column;box-shadow:0 18px 44px rgba(224,156,52,.2),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.project-card:hover{transform:translateY(-4px);border-color:rgba(255,196,96,.95);box-shadow:0 24px 54px rgba(224,156,52,.3),inset 0 1px 0 rgba(255,255,255,.95)}
+.project-card:before{content:"";position:absolute;z-index:-1;width:230px;height:230px;border-radius:50%;right:-102px;top:-145px;background:radial-gradient(circle,rgba(255,178,74,.16),rgba(255,178,74,.04) 48%,transparent 72%);pointer-events:none}
+.project-card:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.5),transparent 28%);z-index:-1}
+.card-2:before,.card-3:before,.card-4:before,.card-5:before{background:radial-gradient(circle,rgba(140,203,243,.18),rgba(140,203,243,.05) 48%,transparent 72%)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.category{font-size:10px;font-weight:700;color:#c07b16;letter-spacing:.035em}
+.category-en{font-size:8px;letter-spacing:.15em;color:#a5946c}
+.card-2 .category,.card-3 .category,.card-4 .category,.card-5 .category{color:#c07b16}
+.project-card h2{position:relative;z-index:1;font-family:var(--sans);font-size:25px;line-height:1.24;font-weight:600;letter-spacing:-.045em;margin:24px 0 6px;max-width:92%;text-wrap:pretty}
+.repo{position:relative;z-index:1;width:fit-content;font-size:11px;color:#5fa8dc;text-decoration:none;overflow-wrap:anywhere;transition:color .18s ease}
+.repo:hover{color:#3c86bd;text-decoration:underline;text-underline-offset:3px}
+.summary{font-size:13px;line-height:1.75;color:#7d6c46;margin:18px 0 14px;max-width:96%}
+.detail{border-top:1px solid rgba(74,59,32,.12);padding:11px 0 0;margin-top:9px}
+.detail span{font-size:9px;letter-spacing:.07em;color:#b08d4a;font-weight:700}
+.detail p{font-size:12px;line-height:1.7;color:#5d4d2c;margin:5px 0 0}
+.growth{padding-bottom:13px}
+.reason{padding-bottom:13px}
+.signal{margin-top:auto;display:flex;gap:8px;align-items:center;color:#a5946c;font-size:10px;line-height:1.5;padding:10px 0 12px}
+.signal-dot{flex:0 0 auto;width:6px;height:6px;background:#ffa53c;border-radius:50%;box-shadow:0 0 0 4px rgba(255,165,60,.14)}
+.actions{display:flex;gap:8px;position:relative;z-index:1}
+.action{display:inline-flex;gap:14px;align-items:center;border:1px solid transparent;border-radius:999px;padding:10px 15px;font-size:11px;font-weight:650;text-decoration:none;transition:background .2s ease,transform .2s ease,box-shadow .2s ease}
+.action:hover{transform:translateY(-1px)}
+.action:active{transform:scale(.98)}
+.action-github{background:linear-gradient(135deg,#ffc95e,#ff9d2e);color:#fff;box-shadow:0 5px 18px rgba(255,157,46,.32)}
+.action-github:hover{background:linear-gradient(135deg,#ffd57c,#ffab45);box-shadow:0 8px 25px rgba(255,157,46,.42)}
+.action-demo{background:rgba(255,255,255,.6);color:#5fa8dc;border-color:rgba(255,255,255,.85)}
+.action-demo:hover{background:rgba(255,255,255,.88);border-color:var(--line-strong)}
+.action:focus-visible,.mast-meta a:focus-visible,.repo:focus-visible{outline:2px solid #ff9d2e;outline-offset:3px}
+.card-index{position:absolute;right:23px;bottom:20px;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:#dcc79c}
+.footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.8);padding-top:16px;margin-top:26px;color:#a5946c;font-size:10px;line-height:1.65}
+.footer a{color:#5fa8dc;text-decoration:none}
+@media(max-width:720px){.masthead{height:64px;padding:0 17px}.mast-meta{gap:7px;font-size:10px}.mast-meta span{display:none}.mast-meta a{padding:8px 11px}.page{padding:36px 17px 42px}.hero{grid-template-columns:1fr;gap:15px;padding-bottom:25px}.hero h1{font-size:clamp(42px,12vw,54px);margin-top:17px}.hero p{font-size:13px}.date-card{justify-self:start;text-align:left;padding:10px 13px;display:flex;align-items:center;gap:11px;border-radius:14px}.date-day{font-size:28px}.date-month{margin:0 0 2px}.date-card small{margin:0 0 0 2px}.section-head{align-items:start;flex-direction:column;gap:7px;margin-top:25px}.section-head h2{font-size:21px}.cards{grid-template-columns:1fr;gap:12px}.project-card{min-height:340px;padding:20px;border-radius:19px}.project-card h2{font-size:23px;margin-top:21px}.summary{font-size:12px}.detail p{font-size:11px}.footer{flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <header class="masthead"><div class="brand"><span class="brand-mark">G</span><div>GitHub Daily<small>OPEN SOURCE FIELDNOTES</small></div></div><div class="mast-meta"><span>登录后在对话中输入“今天的”</span><a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending ↗</a></div></header>
+  <main class="page">
+    <section class="hero"><div><div class="eyebrow">普通人成长 · AI 办公 · 生活实验</div><h1>五个方向，<em>每天一点新发现。</em></h1><p>每天从 GitHub 挑选五个普通人能看懂、能体验的项目，覆盖数据分析、办公自动化、知识管理、创作和生活。看完就知道它能帮你做什么、如何开始。</p></div><div class="date-card"><div class="date-day">10</div><div class="date-month">2026 · 12 / TODAY'S EDITION</div><small>上海时间 2026-12-10</small></div></section>
+    <section class="section-head"><h2>今日五向精选</h2><p>5 PICKS　/　FOR EVERYDAY GROWTH</p></section>
+    <section class="cards"><article class="project-card card-1">
+      <div class="card-top"><span class="category">01 / AI + 数据分析</span><span class="category-en">AI + DATA</span></div>
+      <h2>小遥账单桌面版：支付宝微信账单导进去，本地就出消费分析</h2>
+      <a class="repo" href="https://github.com/dtsola/xiaoyaoprivatebill-desktop" target="_blank" rel="noopener noreferrer">dtsola/xiaoyaoprivatebill-desktop <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>完全离线的个人账单分析桌面应用：导入支付宝/微信 CSV，本机完成年度、月度、分类、时间多维统计和消费洞察，内置 MCP 还能让 AI 用大白话查账</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想搞清楚钱花哪了、又不想把账单传到云上——导出 CSV 拖进去，几张图表看清全年趋势和分类占比，还能直接问「上个月外卖花了多少」</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>官网看介绍 → Releases 下 Windows 的 x64-setup.exe 或 Mac 的 universal.dmg 双击装 → 导入账单 CSV 即可看图表，全程离线不用账号；想让 AI 自然语言查账需另配小遥 Claw（自带 MCP 接口）</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会看年度/分类/趋势图表，练习用结构化数据做消费复盘，了解 MCP 怎么让 AI 查本地数据</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>Win/Mac 安装包齐全、完全离线隐私好、账单分析维度全；它是分析工具不是记账 App，AI 查账要额外配小遥 Claw，桌面版仓库很新、star 少</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/dtsola/xiaoyaoprivatebill-desktop" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://www.xiaoyaosai.com/xiaoyaoprivatebill-desktop/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">01</span>
+    </article>
+<article class="project-card card-2">
+      <div class="card-top"><span class="category">02 / AI办公自动化</span><span class="category-en">AI + WORKFLOW</span></div>
+      <h2>简小匠 CV-Tailor：一份简历母版，按岗位改出能过机筛的 A4 简历</h2>
+      <a class="repo" href="https://github.com/duyunzhoudyz/CV-Tailor" target="_blank" rel="noopener noreferrer">duyunzhoudyz/CV-Tailor <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>本地优先的免费网页简历工作台：先跑六维 ATS 体检和岗位缺口分析，再按需接自己的 AI 做防编造改写和翻译，导出可检索的 PDF/Word</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>投简历总被机筛刷掉、又怕 AI 改得编造经历——打开网页免注册，对着岗位描述一句句改，导出排版规范的 A4 简历</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>直接开官网 cv-tailor.win，免注册、数据只存浏览器 → 填一份母版 → 用规则引擎先做 ATS 体检（免 Key）→ 想要 AI 改写和翻译再填自己的模型 Key；也能下载源码自托管</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会对照岗位拆关键词，看懂 ATS 机筛逻辑，练习用 AI 辅助改写但不编造经历</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>网页版免注册开箱即用、规则体检不花钱、MIT 开源可自托管；AI 改写和翻译要自配 Key，自托管需要 Node 22+</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/duyunzhoudyz/CV-Tailor" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://cv-tailor.win" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">02</span>
+    </article>
+<article class="project-card card-3">
+      <div class="card-top"><span class="category">03 / AI知识管理</span><span class="category-en">AI + KNOWLEDGE</span></div>
+      <h2>OpenNote：把笔记和 AI 助手放一起，回答能翻回原文出处</h2>
+      <a class="repo" href="https://github.com/the-flash-7/open-note" target="_blank" rel="noopener noreferrer">the-flash-7/open-note <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>本地优先的智能笔记应用：Markdown 笔记存本地 SQLite，带分类、搜索和预览，AI 助手能在你的笔记里检索、引用、整理，Win/Mac/Linux 全平台</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>资料存了一堆、想找一句话翻半天、又怕 AI 瞎编——把笔记交给它，AI 基于你自己的笔记回答，还能点回原文核对</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>官网看介绍 → Releases 下 Windows 的 setup.exe 或 Mac 的 dmg 安装 → 新建笔记开始记；基础笔记和搜索离线可用，AI 问答要在设置里接一个大模型 Key</p></div>
+      <div class="detail growth"><span>可以提升</span><p>练习用分类和搜索管理笔记，体验带出处的问答（回答可溯源），了解 AI 助手怎么读你的本地库</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>三平台安装包齐全、官网文档完整、Apache 开源、基础功能离线可用；是较新的 Agent Harness 笔记，AI 进阶功能要配 Key，概念偏多需要摸索</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/the-flash-7/open-note" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://opennote.zsdn.net" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">03</span>
+    </article>
+<article class="project-card card-4">
+      <div class="card-top"><span class="category">04 / AI创作与内容</span><span class="category-en">AI + CREATION</span></div>
+      <h2>Cover Studio：一句话出封面海报，还能拆成图层逐个改</h2>
+      <a class="repo" href="https://github.com/lonely-dance-lab/cover-studio" target="_blank" rel="noopener noreferrer">lonely-dance-lab/cover-studio <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>网页版 AI 生图+拆层工作台：输入提示词做封面、小红书图、电商海报，再把成品拆成透明图层，拖动缩放、调叠放顺序，导出合成图或图层包</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>公众号封面、小红书配图想做得好看又不会 PS——先让 AI 出图，再把文字元素拆成图层单独挪位置，不用整张重做</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>直接开在线版 cover.aigce.com，点「载入示例」免 Key 就能试图层拖动和导出；要自己生成新图得填蚂蚁数科 MaaS 的 API Key，或下载仓库用 Python 本地跑</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会用提示词做封面、理解图层拆解与排版，练习局部修改而不是整图重生成</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>在线版免安装、载入示例免 Key 就能玩、图层编辑思路新颖、海报题材近期没重复；生成新图要申请 MaaS Key，拆出的文字是像素图不能直接改</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/lonely-dance-lab/cover-studio" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://cover.aigce.com/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">04</span>
+    </article>
+<article class="project-card card-5">
+      <div class="card-top"><span class="category">05 / AI生活实验室</span><span class="category-en">AI + LIFE</span></div>
+      <h2>IronM：看得懂你睡眠和旧伤的 AI 健身教练，网页直接开练</h2>
+      <a class="repo" href="https://github.com/thetahealth/ironm" target="_blank" rel="noopener noreferrer">thetahealth/ironm <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>开源 AI 健身教练：把训练、饮食、睡眠和身体情况放一起看，用摄像头查动作、按你的情况定计划和吃多少，任何改动都先问你，在线版手机浏览器就能用</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想健身又请不起私教、不知道自己这情况该怎么练——告诉它目标和旧伤，它给出能执行的训练和饮食安排，练完还能记录</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>直接开 ironm.mirobody.ai，免安装、手机浏览器注册就能用；想自己托管就 Docker 一条命令（Win/Mac/Linux），但要自备一个 LLM API Key，首次约十几分钟</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会把身体数据变成可执行的训练饮食计划，体验 AI 先确认再改的协作方式，了解摄像头动作检查</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>在线版免安装免配置直接玩、开源可自托管、会综合睡眠旧伤等真实情况、改动先问人；深度用或私有化要自备 LLM Key，健身效果因人而异</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/thetahealth/ironm" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://ironm.mirobody.ai" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">05</span>
+    </article></section>
+    <footer class="footer"><span>项目来源：GitHub 仓库与 README。简介和上手方式按项目公开资料整理。</span><span>更新于上海时间 2026-12-10</span></footer>
+  </main>
+</body>
+</html>
