@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF3D6">
+  <meta name="description" content="GitHub Daily：每天精选五个帮助普通人成长、提效和改善生活的开源项目。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23ffa53c'/%3E%3Ctext x='16' y='23' font-size='21' text-anchor='middle' fill='%23fff' font-family='Arial'%3EG%3C/text%3E%3C/svg%3E">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>GitHub Daily · 2026.12.12</title>
+  <style>
+:root{color-scheme:light;--ink:#4a3b20;--muted:#8b7a55;--muted-2:#a5946c;--line:rgba(255,255,255,.75);--line-strong:rgba(255,178,74,.7);--orange:#ff9d2e;--blue:#5fa8dc;--surface:rgba(255,255,255,.58);--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Microsoft YaHei","PingFang SC",sans-serif;font-family:var(--sans);color:var(--ink);background:#fff7e3;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{position:relative;margin:0;min-height:100vh;overflow-x:hidden;background:linear-gradient(180deg,#fff8e6 0%,#ffefc0 42%,#f7f2d6 62%,#d7ebf8 100%);color:var(--ink)}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(560px 420px at 12% 8%,rgba(255,176,64,.28),transparent 70%),radial-gradient(520px 460px at 92% 28%,rgba(122,196,240,.26),transparent 70%),radial-gradient(640px 380px at 50% 108%,rgba(255,205,110,.32),transparent 72%),radial-gradient(440px 320px at 80% 86%,rgba(140,205,245,.28),transparent 70%)}
+a{color:inherit}
+.masthead,.page{position:relative;z-index:1}
+.masthead{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,92px);border-bottom:1px solid rgba(255,255,255,.72);background:rgba(255,251,240,.62);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.045em;font-size:15px}
+.brand-mark{width:35px;height:35px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#ffd25e,#ffa53c);color:#fff;font-family:var(--sans);font-size:18px;font-weight:700;box-shadow:0 5px 20px rgba(255,165,60,.38),inset 0 1px 0 rgba(255,255,255,.55)}
+.brand small{display:block;color:#b39b62;font-size:9px;letter-spacing:.19em;font-weight:650;margin-top:3px}
+.mast-meta{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:11px}
+.mast-meta a{text-decoration:none;border:1px solid rgba(255,255,255,.85);border-radius:999px;padding:9px 13px;background:rgba(255,255,255,.5);transition:all .2s ease}
+.mast-meta a:hover{border-color:var(--line-strong);background:rgba(255,214,130,.4);color:#7a5c22}
+.page{max-width:1270px;margin:auto;padding:58px clamp(20px,6vw,92px) 62px}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:34px;align-items:end;padding:4px 0 36px;border-bottom:1px solid rgba(255,255,255,.8)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.12em;color:#a5721f;font-weight:650;border:1px solid rgba(255,255,255,.85);background:rgba(255,255,255,.5);border-radius:999px;padding:8px 12px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:#ffa53c;box-shadow:0 0 10px rgba(255,165,60,.8)}
+.hero h1{font-family:var(--sans);font-size:clamp(39px,5.6vw,66px);font-weight:650;letter-spacing:-.05em;line-height:1.12;margin:25px 0 19px;max-width:790px;text-wrap:balance}
+.hero h1 em{font-weight:650;color:#ff9d2e;font-style:normal;text-shadow:0 2px 0 rgba(255,255,255,.55);white-space:nowrap}
+.hero p{max-width:670px;font-size:14px;color:var(--muted);line-height:1.8;margin:0}
+.date-card{justify-self:end;text-align:right;padding:16px 18px 14px;border:1px solid rgba(255,255,255,.85);border-radius:18px;background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 16px 40px rgba(233,164,58,.2),inset 0 1px 0 rgba(255,255,255,.9)}
+.date-day{font-family:var(--sans);font-size:44px;font-weight:600;line-height:1;color:#ff9d2e;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.date-month{font-size:9px;letter-spacing:.14em;color:#a5946c;margin-top:9px}
+.date-card small{display:block;font-size:10px;color:#a5946c;margin-top:12px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:31px 0 16px}
+.section-head h2{font-family:var(--sans);font-weight:600;letter-spacing:-.045em;font-size:23px;margin:0}
+.section-head p{font-size:9px;letter-spacing:.12em;color:#a5946c;margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.project-card{position:relative;isolation:isolate;overflow:hidden;min-height:365px;padding:24px 25px 21px;background:rgba(255,255,255,.58);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border:1.5px solid rgba(255,255,255,.85);border-radius:22px;display:flex;flex-direction:column;box-shadow:0 18px 44px rgba(224,156,52,.2),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.project-card:hover{transform:translateY(-4px);border-color:rgba(255,196,96,.95);box-shadow:0 24px 54px rgba(224,156,52,.3),inset 0 1px 0 rgba(255,255,255,.95)}
+.project-card:before{content:"";position:absolute;z-index:-1;width:230px;height:230px;border-radius:50%;right:-102px;top:-145px;background:radial-gradient(circle,rgba(255,178,74,.16),rgba(255,178,74,.04) 48%,transparent 72%);pointer-events:none}
+.project-card:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.5),transparent 28%);z-index:-1}
+.card-2:before,.card-3:before,.card-4:before,.card-5:before{background:radial-gradient(circle,rgba(140,203,243,.18),rgba(140,203,243,.05) 48%,transparent 72%)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.category{font-size:10px;font-weight:700;color:#c07b16;letter-spacing:.035em}
+.category-en{font-size:8px;letter-spacing:.15em;color:#a5946c}
+.card-2 .category,.card-3 .category,.card-4 .category,.card-5 .category{color:#c07b16}
+.project-card h2{position:relative;z-index:1;font-family:var(--sans);font-size:25px;line-height:1.24;font-weight:600;letter-spacing:-.045em;margin:24px 0 6px;max-width:92%;text-wrap:pretty}
+.repo{position:relative;z-index:1;width:fit-content;font-size:11px;color:#5fa8dc;text-decoration:none;overflow-wrap:anywhere;transition:color .18s ease}
+.repo:hover{color:#3c86bd;text-decoration:underline;text-underline-offset:3px}
+.summary{font-size:13px;line-height:1.75;color:#7d6c46;margin:18px 0 14px;max-width:96%}
+.detail{border-top:1px solid rgba(74,59,32,.12);padding:11px 0 0;margin-top:9px}
+.detail span{font-size:9px;letter-spacing:.07em;color:#b08d4a;font-weight:700}
+.detail p{font-size:12px;line-height:1.7;color:#5d4d2c;margin:5px 0 0}
+.growth{padding-bottom:13px}
+.reason{padding-bottom:13px}
+.signal{margin-top:auto;display:flex;gap:8px;align-items:center;color:#a5946c;font-size:10px;line-height:1.5;padding:10px 0 12px}
+.signal-dot{flex:0 0 auto;width:6px;height:6px;background:#ffa53c;border-radius:50%;box-shadow:0 0 0 4px rgba(255,165,60,.14)}
+.actions{display:flex;gap:8px;position:relative;z-index:1}
+.action{display:inline-flex;gap:14px;align-items:center;border:1px solid transparent;border-radius:999px;padding:10px 15px;font-size:11px;font-weight:650;text-decoration:none;transition:background .2s ease,transform .2s ease,box-shadow .2s ease}
+.action:hover{transform:translateY(-1px)}
+.action:active{transform:scale(.98)}
+.action-github{background:linear-gradient(135deg,#ffc95e,#ff9d2e);color:#fff;box-shadow:0 5px 18px rgba(255,157,46,.32)}
+.action-github:hover{background:linear-gradient(135deg,#ffd57c,#ffab45);box-shadow:0 8px 25px rgba(255,157,46,.42)}
+.action-demo{background:rgba(255,255,255,.6);color:#5fa8dc;border-color:rgba(255,255,255,.85)}
+.action-demo:hover{background:rgba(255,255,255,.88);border-color:var(--line-strong)}
+.action:focus-visible,.mast-meta a:focus-visible,.repo:focus-visible{outline:2px solid #ff9d2e;outline-offset:3px}
+.card-index{position:absolute;right:23px;bottom:20px;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:#dcc79c}
+.footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.8);padding-top:16px;margin-top:26px;color:#a5946c;font-size:10px;line-height:1.65}
+.footer a{color:#5fa8dc;text-decoration:none}
+@media(max-width:720px){.masthead{height:64px;padding:0 17px}.mast-meta{gap:7px;font-size:10px}.mast-meta span{display:none}.mast-meta a{padding:8px 11px}.page{padding:36px 17px 42px}.hero{grid-template-columns:1fr;gap:15px;padding-bottom:25px}.hero h1{font-size:clamp(42px,12vw,54px);margin-top:17px}.hero p{font-size:13px}.date-card{justify-self:start;text-align:left;padding:10px 13px;display:flex;align-items:center;gap:11px;border-radius:14px}.date-day{font-size:28px}.date-month{margin:0 0 2px}.date-card small{margin:0 0 0 2px}.section-head{align-items:start;flex-direction:column;gap:7px;margin-top:25px}.section-head h2{font-size:21px}.cards{grid-template-columns:1fr;gap:12px}.project-card{min-height:340px;padding:20px;border-radius:19px}.project-card h2{font-size:23px;margin-top:21px}.summary{font-size:12px}.detail p{font-size:11px}.footer{flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <header class="masthead"><div class="brand"><span class="brand-mark">G</span><div>GitHub Daily<small>OPEN SOURCE FIELDNOTES</small></div></div><div class="mast-meta"><span>登录后在对话中输入“今天的”</span><a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending ↗</a></div></header>
+  <main class="page">
+    <section class="hero"><div><div class="eyebrow">普通人成长 · AI 办公 · 生活实验</div><h1>五个方向，<em>每天一点新发现。</em></h1><p>每天从 GitHub 挑选五个普通人能看懂、能体验的项目，覆盖数据分析、办公自动化、知识管理、创作和生活。看完就知道它能帮你做什么、如何开始。</p></div><div class="date-card"><div class="date-day">12</div><div class="date-month">2026 · 12 / TODAY'S EDITION</div><small>上海时间 2026-12-12</small></div></section>
+    <section class="section-head"><h2>今日五向精选</h2><p>5 PICKS　/　FOR EVERYDAY GROWTH</p></section>
+    <section class="cards"><article class="project-card card-1">
+      <div class="card-top"><span class="category">01 / AI + 数据分析</span><span class="category-en">AI + DATA</span></div>
+      <h2>Excel AI 助手：用大白话批量改表格</h2>
+      <a class="repo" href="https://github.com/georgekhananaev/excel-ai-assistant" target="_blank" rel="noopener noreferrer">georgekhananaev/excel-ai-assistant <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>读入 Excel/CSV，选中单元格或整列，用一句中文指令让 AI 批量清洗、改写、提取，可接本地 Ollama 或 OpenAI。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>手上有一堆客户名单、销售表要统一格式、补字段、去重清洗，又不想一条条手动改的时候。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>装 Python 3.13 和 uv，git clone 后 uv sync 再运行；设置里填 OpenAI Key 或接本地 Ollama，打开表格选区域输入指令即可。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>练习把重复的表格清洗拆成 AI 能执行的指令，理解批量处理要和人工复核配合。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>把“复制粘贴改一下午”的表格活交给 AI，是数据分析里最省时的一步；门槛是要装 Python，动手前可让 AI 带你装环境。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/georgekhananaev/excel-ai-assistant" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">01</span>
+    </article>
+<article class="project-card card-2">
+      <div class="card-top"><span class="category">02 / AI办公自动化</span><span class="category-en">AI + WORKFLOW</span></div>
+      <h2>OpenWhisper：全局热键说话自动成文</h2>
+      <a class="repo" href="https://github.com/knuckles92/openwhisper" target="_blank" rel="noopener noreferrer">knuckles92/openwhisper <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>在任何软件里按快捷键说话，松手就把语音转成文字贴进光标处；还能转写音频文件、抓会议录音生成纪要。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>写日报、回消息、记灵感时懒得打字，或开完会想把录音变成能搜索、能整理的文稿。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>到官网 openwhisper.app 或 GitHub Releases 下 Windows/Mac 安装包，装好选一个本地语音模型即可开说；AI 润色文字可选配自己的模型。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>体验“语音→文字→AI 润色”的完整链路，理解本地模型与云模型的取舍。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>安装即用、全平台、本地跑不上传，会议和音频转写一并解决；唯一门槛是首次要下载语音模型。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/knuckles92/openwhisper" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://openwhisper.app/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">02</span>
+    </article>
+<article class="project-card card-3">
+      <div class="card-top"><span class="category">03 / AI知识管理</span><span class="category-en">AI + KNOWLEDGE</span></div>
+      <h2>Noda：把笔记变成会回答的本地知识库</h2>
+      <a class="repo" href="https://github.com/timaga/noda-local-ai-notes" target="_blank" rel="noopener noreferrer">timaga/noda-local-ai-notes <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>Windows 本地笔记应用，笔记存成 Markdown 文件，可对整库提问并给出引用的原文出处，还能看知识图谱。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>积累了几百条读书笔记、工作记录，想“问一句就找到相关内容”而不是翻文件夹的时候。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>下 Noda-Setup-x64.exe 安装，选一个本地模型让它下载；新建项目导入 Markdown，用 Ctrl+Shift+Space 快速记录，提问时点引用回原文核对。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>练习“本地优先 + 带出处问答”的知识管理方式，理解 RAG 为什么要标引用。</p></div>
+      <div class="detail"><span>学习价值</span><p>7/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>数据全在本机、答案带原文出处不瞎编；仅 Windows、首次要下模型，源码许可限非商用。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/timaga/noda-local-ai-notes" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">03</span>
+    </article>
+<article class="project-card card-4">
+      <div class="card-top"><span class="category">04 / AI创作与内容</span><span class="category-en">AI + CREATION</span></div>
+      <h2>PhotoPane：9MB 的轻量修图 + 本地 AI 抠图超分</h2>
+      <a class="repo" href="https://github.com/sokoloff-rv/photopane" target="_blank" rel="noopener noreferrer">sokoloff-rv/photopane <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>打开快、体积小的跨平台图片编辑器，能调色修图排版，还内置本地 AI 抠图和 2x/4x 超分，图片不上传。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想给照片调光调色、做张简单海报，或把模糊图放大清晰，又不想装几个 G 的 PS 的时候。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>官网 photopane.net 下 Win/Mac 安装包，或直接在 app.photopane.net 用浏览器试用；修完直接导出，只有云端 AI 才需自己的 Key。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>熟悉图层、蒙版、调色这些修图基本功，顺带体会本地 AI 和云端 AI 的成本差别。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>9MB 安装包秒开、离线可用，本地 AI 抠图超分不花钱；高级云端 AI 才要自备 Key，适合当 PS 的轻量替代。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/sokoloff-rv/photopane" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://app.photopane.net/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">04</span>
+    </article>
+<article class="project-card card-5">
+      <div class="card-top"><span class="category">05 / AI生活实验室</span><span class="category-en">AI + LIFE</span></div>
+      <h2>Ackem：能陪你聊也能帮你干活的本地 AI 伙伴</h2>
+      <a class="repo" href="https://github.com/jasonliu0826/ackem" target="_blank" rel="noopener noreferrer">jasonliu0826/ackem <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>本地优先的桌面 AI 伙伴，会记住你说过的事，也能调用工具真的去整理文件、查资料、跑任务。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想有个随叫随到、记得你偏好的 AI 助手，顺便让它帮忙归置桌面文件和找资料的时候。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>下 Windows zip 或 Mac dmg，解压打开，在设置里填 OpenAI 兼容的模型 Key；先聊几句建立记忆，再让它试着整理一个文件夹。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>体验“有记忆的 AI 助手”和“AI 真的动手执行任务”，理解 Agent 的边界和审批机制。</p></div>
+      <div class="detail"><span>学习价值</span><p>7/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>数据放本机、记忆和任务执行打通；要自备模型 Key，Windows 是 zip 免安装，功能仍在快速迭代。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/jasonliu0826/ackem" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">05</span>
+    </article></section>
+    <footer class="footer"><span>项目来源：GitHub 仓库与 README。简介和上手方式按项目公开资料整理。</span><span>更新于上海时间 2026-12-12</span></footer>
+  </main>
+</body>
+</html>
