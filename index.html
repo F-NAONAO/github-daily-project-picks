@@ -7,7 +7,7 @@
   <meta name="description" content="GitHub Daily：每天精选五个帮助普通人成长、提效和改善生活的开源项目。">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23ffa53c'/%3E%3Ctext x='16' y='23' font-size='21' text-anchor='middle' fill='%23fff' font-family='Arial'%3EG%3C/text%3E%3C/svg%3E">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-  <title>GitHub Daily · 2026.12.17</title>
+  <title>GitHub Daily · 2026.12.18</title>
   <style>
 :root{color-scheme:light;--ink:#4a3b20;--muted:#8b7a55;--muted-2:#a5946c;--line:rgba(255,255,255,.75);--line-strong:rgba(255,178,74,.7);--orange:#ff9d2e;--blue:#5fa8dc;--surface:rgba(255,255,255,.58);--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Microsoft YaHei","PingFang SC",sans-serif;font-family:var(--sans);color:var(--ink);background:#fff7e3;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 *{box-sizing:border-box}
@@ -77,74 +77,74 @@ a{color:inherit}
 <body>
   <header class="masthead"><div class="brand"><span class="brand-mark">G</span><div>GitHub Daily<small>OPEN SOURCE FIELDNOTES</small></div></div><div class="mast-meta"><span>登录后在对话中输入“今天的”</span><a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending ↗</a></div></header>
   <main class="page">
-    <section class="hero"><div><div class="eyebrow">普通人成长 · AI 办公 · 生活实验</div><h1>五个方向，<em>每天一点新发现。</em></h1><p>每天从 GitHub 挑选五个普通人能看懂、能体验的项目，覆盖数据分析、办公自动化、知识管理、创作和生活。看完就知道它能帮你做什么、如何开始。</p></div><div class="date-card"><div class="date-day">17</div><div class="date-month">2026 · 12 / TODAY'S EDITION</div><small>上海时间 2026-12-17</small></div></section>
+    <section class="hero"><div><div class="eyebrow">普通人成长 · AI 办公 · 生活实验</div><h1>五个方向，<em>每天一点新发现。</em></h1><p>每天从 GitHub 挑选五个普通人能看懂、能体验的项目，覆盖数据分析、办公自动化、知识管理、创作和生活。看完就知道它能帮你做什么、如何开始。</p></div><div class="date-card"><div class="date-day">18</div><div class="date-month">2026 · 12 / TODAY'S EDITION</div><small>上海时间 2026-12-18</small></div></section>
     <section class="section-head"><h2>今日五向精选</h2><p>5 PICKS　/　FOR EVERYDAY GROWTH</p></section>
     <section class="cards"><article class="project-card card-1">
       <div class="card-top"><span class="category">01 / AI + 数据分析</span><span class="category-en">AI + DATA</span></div>
-      <h2>Codata · 大白话问数据，自动出图表看板</h2>
-      <a class="repo" href="https://github.com/Mlilion/Codata" target="_blank" rel="noopener noreferrer">Mlilion/Codata <span>↗</span></a>
-      <div class="detail"><span>一句话介绍</span><p>本地优先的桌面数据分析助手：用中文问一句，它自己找表、写 SQL、跑出结果，还能把图表钉到看板。</p></div>
-      <div class="detail"><span>普通人使用场景</span><p>手里有一份销售或用户表格，想知道『哪个渠道转化率最高』，不用写 SQL，直接打字问，它给你结果卡片和图表。</p></div>
-      <div class="detail"><span>小白体验步骤</span><p>去 Releases 下 Win 的 x64-setup.exe 或 Mac 的 dmg，装完连上数据源或示例库；在线体验要扫码进作者群拿方式。AI 问数需配自己的大模型 Key。</p></div>
-      <div class="detail growth"><span>可以提升</span><p>练『用自然语言提数据问题』，看懂它生成的 SQL 和指标口径，理解从提问到图表的完整链路。</p></div>
+      <h2>openhare：桌面里的 AI SQL 助手</h2>
+      <a class="repo" href="https://github.com/sjjian/openhare" target="_blank" rel="noopener noreferrer">sjjian/openhare <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>一个跨平台桌面 SQL 客户端，能让 AI 帮你写、优化和解释查询语句。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>你有一份 SQLite 或 DuckDB 数据，想查销量、算复购、做分组统计，又不想一上来就背 SQL。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>Releases 下 Windows exe 或 Mac dmg，先连本地 SQLite/DuckDB；用自然语言描述问题，核对 AI 生成的 SQL 再执行。README 未写 AI 免费额度，模型配置以应用内为准。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会把业务问题拆成筛选、分组、聚合和排序，并养成执行前核对 SQL 的习惯。</p></div>
       <div class="detail"><span>学习价值</span><p>8/10</p></div>
-      <div class="detail reason"><span>推荐理由</span><p>把『问数据』做成了普通业务人员也能用的桌面软件，Win/Mac 都有现成安装包。限制:真正问数要先连数据源、自配模型 Key，纯小白第一步会卡在这。</p></div>
-      <div class="actions"><a class="action action-github" href="https://github.com/Mlilion/Codata" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <div class="detail reason"><span>推荐理由</span><p>安装包真实、全平台可用，适合练习“说人话查数据”。它偏数据库客户端，不是零代码 BI；高危 SQL 会要求确认，别直接连生产库试。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/sjjian/openhare" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://sjjian.github.io/openhare/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
       <span class="card-index">01</span>
     </article>
 <article class="project-card card-2">
       <div class="card-top"><span class="category">02 / AI办公自动化</span><span class="category-en">AI + WORKFLOW</span></div>
-      <h2>Translator · 文档翻译不改格式</h2>
-      <a class="repo" href="https://github.com/OA-Creation/XL_Translator" target="_blank" rel="noopener noreferrer">OA-Creation/XL_Translator <span>↗</span></a>
-      <div class="detail"><span>一句话介绍</span><p>开源免费的文档翻译软件，Excel、Word、PPT、PDF 甚至 CAD 图纸都能翻，译文直接写回原文件、版式不乱。</p></div>
-      <div class="detail"><span>普通人使用场景</span><p>收到一份英文合同或带公式的 Excel 报价单，拖进软件选中文，合并单元格、编号、公式原样保留，不用再手动重排。</p></div>
-      <div class="detail"><span>小白体验步骤</span><p>Releases 下 Win 的 Setup.exe 或 Mac 的 arm64 dmg，装完在『设置-模型服务』填 DeepSeek/OpenAI 等 Key，或本地接 Ollama 免联网；免费开源 MIT。</p></div>
-      <div class="detail growth"><span>可以提升</span><p>练批量文件处理、翻译规则与术语库设置，学会让 AI 按自己的格式要求干活。</p></div>
-      <div class="detail"><span>学习价值</span><p>9/10</p></div>
-      <div class="detail reason"><span>推荐理由</span><p>昨天刚更新，翻译质量流程做得细(逐条检查+全文审校)，文件在本机处理很安心。限制:翻译要模型 Key 或本地模型，扫描件/图片还需支持识图的模型。</p></div>
-      <div class="actions"><a class="action action-github" href="https://github.com/OA-Creation/XL_Translator" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <h2>Godwit：会把敏感信息打码的 AI 邮箱</h2>
+      <a class="repo" href="https://github.com/godwit-email/godwit" target="_blank" rel="noopener noreferrer">godwit-email/godwit <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>本地优先的桌面邮件客户端，AI 能读邮件、做摘要、翻译并起草回复。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>邮箱里堆着客户邮件、验证码和 newsletter，想快速抓住待办，又担心把整箱邮件交给云端模型。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>官网下载 Windows 安装包或 Mac 版，添加 IMAP/SMTP 邮箱；AI 需自备 OpenAI/Anthropic 兼容 Key，也可接 Ollama。应用免费开源，模型调用费另算。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>练习让 AI 提取行动项、起草邮件，以及理解本地脱敏和人工确认为什么重要。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>Windows、macOS、Linux 都有桌面版，发送前需确认，AI 只写草稿不自动发。邮箱授权和模型 Key 要自己配，适合想少收邮件噪音的人。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/godwit-email/godwit" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://godwit.email/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
       <span class="card-index">02</span>
     </article>
 <article class="project-card card-3">
       <div class="card-top"><span class="category">03 / AI知识管理</span><span class="category-en">AI + KNOWLEDGE</span></div>
-      <h2>语阅 Yuyue · 会朗读、有 AI 书伴的阅读器</h2>
-      <a class="repo" href="https://github.com/inokoru/yuyue" target="_blank" rel="noopener noreferrer">inokoru/yuyue <span>↗</span></a>
-      <div class="detail"><span>一句话介绍</span><p>本地优先的读书听书软件，没有账号不用登录，书和笔记都留在自己设备上，还能点哪句读哪句。</p></div>
-      <div class="detail"><span>普通人使用场景</span><p>通勤时想听书，点一段正文就从那句开始朗读、高亮跟着走；隔天打开问 AI 书伴『前情提要』，它只根据你读过的部分回答，不剧透。</p></div>
-      <div class="detail"><span>小白体验步骤</span><p>官网 yuyue-read.airhost.site 或 Releases 下 Win/Mac/Android/iPhone 安装包；朗读有本机离线语音(含声音克隆)和免 Key 在线语音。AI 书伴要接 Apple 智能、Ollama 或自配 Key。</p></div>
-      <div class="detail growth"><span>可以提升</span><p>练把阅读、听书、笔记放在一处，体验『不剧透、可溯源』的 AI 问答怎么帮你看书。</p></div>
+      <h2>5ire：把文档变成能问的本地资料库</h2>
+      <a class="repo" href="https://github.com/nanbingxyz/5ire" target="_blank" rel="noopener noreferrer">nanbingxyz/5ire <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>跨平台 AI 桌面助手，支持本地知识库，可把 PDF、Word、Excel 等资料做向量化后问答。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>下载了一堆课程 PDF、合同和笔记，想直接问“这份资料的重点是什么”，并让答案回到原文。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>官网下载 Windows exe 或 Mac dmg；先接模型 Key 或 Ollama，再导入文档。首次使用会准备本地 bge-m3 嵌入模型；应用免费，API 或本地算力成本自担。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会按主题建资料库、用问题检索文档，并辨别模型回答是否有原文依据。</p></div>
       <div class="detail"><span>学习价值</span><p>8/10</p></div>
-      <div class="detail reason"><span>推荐理由</span><p>12-16 刚更新、全平台都有、免费无账号，AI 朗读和书伴都实用。限制:高级 AI 问答要自己配模型 Key 或用 Apple 智能，普通朗读则开箱即用。</p></div>
-      <div class="actions"><a class="action action-github" href="https://github.com/inokoru/yuyue" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://yuyue-read.airhost.site/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <div class="detail reason"><span>推荐理由</span><p>有真实桌面安装包，知识库向量在本地处理，不用先搭服务器。MCP 工具进阶功能还需 Python/Node/uv，新手先只用文档问答即可。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/nanbingxyz/5ire" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://5ire.app" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
       <span class="card-index">03</span>
     </article>
 <article class="project-card card-4">
       <div class="card-top"><span class="category">04 / AI创作与内容</span><span class="category-en">AI + CREATION</span></div>
-      <h2>Cova · 一句话生成专业封面</h2>
-      <a class="repo" href="https://github.com/guizimo/cova" target="_blank" rel="noopener noreferrer">guizimo/cova <span>↗</span></a>
-      <div class="detail"><span>一句话介绍</span><p>专业级封面生成工具，实时预览、模板管理、多尺寸导出，全部在你浏览器里本地跑。</p></div>
-      <div class="detail"><span>普通人使用场景</span><p>写完一篇公众号文章或视频，想要一张拿得出手的封面，打开网页选模板、改文字配色，几分钟导出多平台尺寸。</p></div>
-      <div class="detail"><span>小白体验步骤</span><p>直接开在线版 cova.guizimo.com 免安装试；也能下载本地版。开源 GPL。做图在本地浏览器完成，是否要模型 Key 视所用功能而定。</p></div>
-      <div class="detail growth"><span>可以提升</span><p>练封面设计的基本功(排版、配色、层级)，看懂一个好封面是怎么搭出来的。</p></div>
-      <div class="detail"><span>学习价值</span><p>8/10</p></div>
-      <div class="detail reason"><span>推荐理由</span><p>在线就能开箱用、不用注册、封面这个场景人人都用得上。限制:模板和素材丰富度有限，深度玩法要花时间摸索，别指望一句提示就出杂志级成品。</p></div>
-      <div class="actions"><a class="action action-github" href="https://github.com/guizimo/cova" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://cova.guizimo.com/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <h2>OpenPencil：能听懂话的开源设计画布</h2>
+      <a class="repo" href="https://github.com/open-pencil/open-pencil" target="_blank" rel="noopener noreferrer">open-pencil/open-pencil <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>开源 AI 设计编辑器，能直接打开 Figma 文件，用对话改图层、排版和导出页面。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想做公众号封面、活动海报或简单网页，但没有设计基础，也不想从空白画布一点点抠图。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>下载 Windows 或 macOS 安装包，本地编辑无需账号；按 Ctrl+J 打开 AI，接入自己的模型 Key。云端协作另算，基础编辑器和 AI BYOK 模式可免费使用。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>练习把视觉需求说清楚，理解图层、组件、自动布局和设计 token，而不是只会抽盲盒。</p></div>
+      <div class="detail"><span>学习价值</span><p>9/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>Windows/macOS 包已核实，MIT 开源，还能导出 PPTX、SVG、HTML。AI 效果很依赖模型和描述；在线 Cloud 演示本次访问失败，因此主推本地安装版。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/open-pencil/open-pencil" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
       <span class="card-index">04</span>
     </article>
 <article class="project-card card-5">
       <div class="card-top"><span class="category">05 / AI生活实验室</span><span class="category-en">AI + LIFE</span></div>
-      <h2>AI 摄影管家 · 从几千张里挑出好照片</h2>
-      <a class="repo" href="https://github.com/laoziocean-code/ai-photo-manager" target="_blank" rel="noopener noreferrer">laoziocean-code/ai-photo-manager <span>↗</span></a>
-      <div class="detail"><span>一句话介绍</span><p>把海量照片自动去重、过滤糊片，再让 AI 按构图光影等 8 个维度打分点评，一键导出精选和摄影报告。</p></div>
-      <div class="detail"><span>普通人使用场景</span><p>旅行回来几百张照片挑花眼，拖进软件，本地先去掉重复和模糊的，再让 AI 挑出 Top 精选并附理由，还能生成一份可分享的 HTML 报告。</p></div>
-      <div class="detail"><span>小白体验步骤</span><p>Releases 下 Win 的 exe 双击即用，Mac 装 dmg；去重、模糊/过曝过滤在本地零成本。AI 评分要在设置里填智谱 GLM-4V 等视觉模型 Key，按调用付费。</p></div>
-      <div class="detail growth"><span>可以提升</span><p>练照片筛选与质量判断，理解 AI 视觉评分的维度，顺便学会用本地预处理省下 API 费用。</p></div>
+      <h2>Calistenia：浏览器里的 AI 健身教练</h2>
+      <a class="repo" href="https://github.com/guillermoscript/calistenia-app" target="_blank" rel="noopener noreferrer">guillermoscript/calistenia-app <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>免费在线训练 PWA，带新手计划、动作记录、饮食建议和 AI 教练。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想开始居家训练，但不知道每天练什么、动作怎么做，也需要一个能坚持记录的地方。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>用电脑浏览器打开网页版，选免费早期体验并创建账号，先做新手计划；Android 可直接下 APK，暂无 iOS 版。页面标注免信用卡、无广告，AI 训练当前免费。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>学会设定可完成的训练目标、记录组数和休息，并用 AI 调整计划而不是盲目加量。</p></div>
       <div class="detail"><span>学习价值</span><p>8/10</p></div>
-      <div class="detail reason"><span>推荐理由</span><p>真解决『照片太多挑不出』的痛点，Win/Mac 有现成包、本地预处理不花钱。限制:AI 打分必须自配视觉模型 Key 且按量付费，RAW 大批量处理对电脑性能有要求。</p></div>
-      <div class="actions"><a class="action action-github" href="https://github.com/laoziocean-code/ai-photo-manager" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <div class="detail reason"><span>推荐理由</span><p>网页版在 Windows/macOS 浏览器就能用，不要求先装开发环境。部分进度与同步功能需要账号和联网；训练计划不能替代医生或线下指导。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/guillermoscript/calistenia-app" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://gym.guille.tech/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
       <span class="card-index">05</span>
     </article></section>
-    <footer class="footer"><span>项目来源：GitHub 仓库与 README。简介和上手方式按项目公开资料整理。</span><span>更新于上海时间 2026-12-17</span></footer>
+    <footer class="footer"><span>项目来源：GitHub 仓库与 README。简介和上手方式按项目公开资料整理。</span><span>更新于上海时间 2026-12-18</span></footer>
   </main>
 </body>
 </html>
