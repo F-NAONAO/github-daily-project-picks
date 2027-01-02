@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF3D6">
+  <meta name="description" content="GitHub Daily：每天精选五个帮助普通人成长、提效和改善生活的开源项目。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23ffa53c'/%3E%3Ctext x='16' y='23' font-size='21' text-anchor='middle' fill='%23fff' font-family='Arial'%3EG%3C/text%3E%3C/svg%3E">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>GitHub Daily · 2027.01.02</title>
+  <style>
+:root{color-scheme:light;--ink:#4a3b20;--muted:#8b7a55;--muted-2:#a5946c;--line:rgba(255,255,255,.75);--line-strong:rgba(255,178,74,.7);--orange:#ff9d2e;--blue:#5fa8dc;--surface:rgba(255,255,255,.58);--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Microsoft YaHei","PingFang SC",sans-serif;font-family:var(--sans);color:var(--ink);background:#fff7e3;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{position:relative;margin:0;min-height:100vh;overflow-x:hidden;background:linear-gradient(180deg,#fff8e6 0%,#ffefc0 42%,#f7f2d6 62%,#d7ebf8 100%);color:var(--ink)}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(560px 420px at 12% 8%,rgba(255,176,64,.28),transparent 70%),radial-gradient(520px 460px at 92% 28%,rgba(122,196,240,.26),transparent 70%),radial-gradient(640px 380px at 50% 108%,rgba(255,205,110,.32),transparent 72%),radial-gradient(440px 320px at 80% 86%,rgba(140,205,245,.28),transparent 70%)}
+a{color:inherit}
+.masthead,.page{position:relative;z-index:1}
+.masthead{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,92px);border-bottom:1px solid rgba(255,255,255,.72);background:rgba(255,251,240,.62);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.045em;font-size:15px}
+.brand-mark{width:35px;height:35px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#ffd25e,#ffa53c);color:#fff;font-family:var(--sans);font-size:18px;font-weight:700;box-shadow:0 5px 20px rgba(255,165,60,.38),inset 0 1px 0 rgba(255,255,255,.55)}
+.brand small{display:block;color:#b39b62;font-size:9px;letter-spacing:.19em;font-weight:650;margin-top:3px}
+.mast-meta{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:11px}
+.mast-meta a{text-decoration:none;border:1px solid rgba(255,255,255,.85);border-radius:999px;padding:9px 13px;background:rgba(255,255,255,.5);transition:all .2s ease}
+.mast-meta a:hover{border-color:var(--line-strong);background:rgba(255,214,130,.4);color:#7a5c22}
+.page{max-width:1270px;margin:auto;padding:58px clamp(20px,6vw,92px) 62px}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:34px;align-items:end;padding:4px 0 36px;border-bottom:1px solid rgba(255,255,255,.8)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.12em;color:#a5721f;font-weight:650;border:1px solid rgba(255,255,255,.85);background:rgba(255,255,255,.5);border-radius:999px;padding:8px 12px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:#ffa53c;box-shadow:0 0 10px rgba(255,165,60,.8)}
+.hero h1{font-family:var(--sans);font-size:clamp(39px,5.6vw,66px);font-weight:650;letter-spacing:-.05em;line-height:1.12;margin:25px 0 19px;max-width:790px;text-wrap:balance}
+.hero h1 em{font-weight:650;color:#ff9d2e;font-style:normal;text-shadow:0 2px 0 rgba(255,255,255,.55);white-space:nowrap}
+.hero p{max-width:670px;font-size:14px;color:var(--muted);line-height:1.8;margin:0}
+.date-card{justify-self:end;text-align:right;padding:16px 18px 14px;border:1px solid rgba(255,255,255,.85);border-radius:18px;background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 16px 40px rgba(233,164,58,.2),inset 0 1px 0 rgba(255,255,255,.9)}
+.date-day{font-family:var(--sans);font-size:44px;font-weight:600;line-height:1;color:#ff9d2e;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.date-month{font-size:9px;letter-spacing:.14em;color:#a5946c;margin-top:9px}
+.date-card small{display:block;font-size:10px;color:#a5946c;margin-top:12px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:31px 0 16px}
+.section-head h2{font-family:var(--sans);font-weight:600;letter-spacing:-.045em;font-size:23px;margin:0}
+.section-head p{font-size:9px;letter-spacing:.12em;color:#a5946c;margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.project-card{position:relative;isolation:isolate;overflow:hidden;min-height:365px;padding:24px 25px 21px;background:rgba(255,255,255,.58);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border:1.5px solid rgba(255,255,255,.85);border-radius:22px;display:flex;flex-direction:column;box-shadow:0 18px 44px rgba(224,156,52,.2),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.project-card:hover{transform:translateY(-4px);border-color:rgba(255,196,96,.95);box-shadow:0 24px 54px rgba(224,156,52,.3),inset 0 1px 0 rgba(255,255,255,.95)}
+.project-card:before{content:"";position:absolute;z-index:-1;width:230px;height:230px;border-radius:50%;right:-102px;top:-145px;background:radial-gradient(circle,rgba(255,178,74,.16),rgba(255,178,74,.04) 48%,transparent 72%);pointer-events:none}
+.project-card:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.5),transparent 28%);z-index:-1}
+.card-2:before,.card-3:before,.card-4:before,.card-5:before{background:radial-gradient(circle,rgba(140,203,243,.18),rgba(140,203,243,.05) 48%,transparent 72%)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.category{font-size:10px;font-weight:700;color:#c07b16;letter-spacing:.035em}
+.category-en{font-size:8px;letter-spacing:.15em;color:#a5946c}
+.card-2 .category,.card-3 .category,.card-4 .category,.card-5 .category{color:#c07b16}
+.project-card h2{position:relative;z-index:1;font-family:var(--sans);font-size:25px;line-height:1.24;font-weight:600;letter-spacing:-.045em;margin:24px 0 6px;max-width:92%;text-wrap:pretty}
+.repo{position:relative;z-index:1;width:fit-content;font-size:11px;color:#5fa8dc;text-decoration:none;overflow-wrap:anywhere;transition:color .18s ease}
+.repo:hover{color:#3c86bd;text-decoration:underline;text-underline-offset:3px}
+.summary{font-size:13px;line-height:1.75;color:#7d6c46;margin:18px 0 14px;max-width:96%}
+.detail{border-top:1px solid rgba(74,59,32,.12);padding:11px 0 0;margin-top:9px}
+.detail span{font-size:9px;letter-spacing:.07em;color:#b08d4a;font-weight:700}
+.detail p{font-size:12px;line-height:1.7;color:#5d4d2c;margin:5px 0 0}
+.growth{padding-bottom:13px}
+.reason{padding-bottom:13px}
+.signal{margin-top:auto;display:flex;gap:8px;align-items:center;color:#a5946c;font-size:10px;line-height:1.5;padding:10px 0 12px}
+.signal-dot{flex:0 0 auto;width:6px;height:6px;background:#ffa53c;border-radius:50%;box-shadow:0 0 0 4px rgba(255,165,60,.14)}
+.actions{display:flex;gap:8px;position:relative;z-index:1}
+.action{display:inline-flex;gap:14px;align-items:center;border:1px solid transparent;border-radius:999px;padding:10px 15px;font-size:11px;font-weight:650;text-decoration:none;transition:background .2s ease,transform .2s ease,box-shadow .2s ease}
+.action:hover{transform:translateY(-1px)}
+.action:active{transform:scale(.98)}
+.action-github{background:linear-gradient(135deg,#ffc95e,#ff9d2e);color:#fff;box-shadow:0 5px 18px rgba(255,157,46,.32)}
+.action-github:hover{background:linear-gradient(135deg,#ffd57c,#ffab45);box-shadow:0 8px 25px rgba(255,157,46,.42)}
+.action-demo{background:rgba(255,255,255,.6);color:#5fa8dc;border-color:rgba(255,255,255,.85)}
+.action-demo:hover{background:rgba(255,255,255,.88);border-color:var(--line-strong)}
+.action:focus-visible,.mast-meta a:focus-visible,.repo:focus-visible{outline:2px solid #ff9d2e;outline-offset:3px}
+.card-index{position:absolute;right:23px;bottom:20px;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:#dcc79c}
+.footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.8);padding-top:16px;margin-top:26px;color:#a5946c;font-size:10px;line-height:1.65}
+.footer a{color:#5fa8dc;text-decoration:none}
+@media(max-width:720px){.masthead{height:64px;padding:0 17px}.mast-meta{gap:7px;font-size:10px}.mast-meta span{display:none}.mast-meta a{padding:8px 11px}.page{padding:36px 17px 42px}.hero{grid-template-columns:1fr;gap:15px;padding-bottom:25px}.hero h1{font-size:clamp(42px,12vw,54px);margin-top:17px}.hero p{font-size:13px}.date-card{justify-self:start;text-align:left;padding:10px 13px;display:flex;align-items:center;gap:11px;border-radius:14px}.date-day{font-size:28px}.date-month{margin:0 0 2px}.date-card small{margin:0 0 0 2px}.section-head{align-items:start;flex-direction:column;gap:7px;margin-top:25px}.section-head h2{font-size:21px}.cards{grid-template-columns:1fr;gap:12px}.project-card{min-height:340px;padding:20px;border-radius:19px}.project-card h2{font-size:23px;margin-top:21px}.summary{font-size:12px}.detail p{font-size:11px}.footer{flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <header class="masthead"><div class="brand"><span class="brand-mark">G</span><div>GitHub Daily<small>OPEN SOURCE FIELDNOTES</small></div></div><div class="mast-meta"><span>登录后在对话中输入“今天的”</span><a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending ↗</a></div></header>
+  <main class="page">
+    <section class="hero"><div><div class="eyebrow">普通人成长 · AI 办公 · 生活实验</div><h1>五个方向，<em>每天一点新发现。</em></h1><p>每天从 GitHub 挑选五个普通人能看懂、能体验的项目，覆盖数据分析、办公自动化、知识管理、创作和生活。看完就知道它能帮你做什么、如何开始。</p></div><div class="date-card"><div class="date-day">02</div><div class="date-month">2027 · 01 / TODAY'S EDITION</div><small>上海时间 2027-01-02</small></div></section>
+    <section class="section-head"><h2>今日五向精选</h2><p>5 PICKS　/　FOR EVERYDAY GROWTH</p></section>
+    <section class="cards"><article class="project-card card-1">
+      <div class="card-top"><span class="category">01 / AI + 数据分析</span><span class="category-en">AI + DATA</span></div>
+      <h2>Kernova：会帮你写公式的桌面表格</h2>
+      <a class="repo" href="https://github.com/EggFine/Kernova" target="_blank" rel="noopener noreferrer">EggFine/Kernova <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>开源桌面办公套件，表格里选中一列销售数据，让 AI 助手直接帮你写合计公式、检查改动。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>月底对销售表、预算表，记不住 XLOOKUP、FILTER 这些函数时，不用再翻教程。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>下载 Releases 的 Win x64 安装包（41.9MB）装好，打开「模板中心」的月度预算改数字看图表；按 Alt+I 打开 AI 侧栏，选区提问需自配 Claude/OpenAI 兼容 Key 或本机 Ollama、LM Studio。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>看懂表格公式怎么来的、用选区范围控制 AI 看到的数据、逐条核对 AI 的修改。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>12-30 刚发 v0.3.6，表格支持 XLOOKUP/动态数组和 Alt+F1 一键出图，AI 只带选区、多处修改可一起撤销；目前只有 Windows 包，AI 功能要自备模型。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/EggFine/Kernova" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">01</span>
+    </article>
+<article class="project-card card-2">
+      <div class="card-top"><span class="category">02 / AI办公自动化</span><span class="category-en">AI + WORKFLOW</span></div>
+      <h2>Meeting Scribe：不用拉机器人入会的双轨会议纪要</h2>
+      <a class="repo" href="https://github.com/bobobo2026/meeting-scribe" target="_blank" rel="noopener noreferrer">bobobo2026/meeting-scribe <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>本机分轨录下自己和对方的声音，用免费 Whisper 转写、声纹认人，再按职业模板生成 AI 纪要和待办。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>腾讯会议、飞书、网课 1 对 1，不想让 AI 机器人进会议室，也不想把录音传上云。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>下载 Win 免安装 zip（80.5MB）解压双击 exe，或 Mac dmg；先同意录音，开录后本机跑 Whisper 与 CAM++ 声纹，转写免 Key，要 AI 摘要再配模型或本地 Ollama。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>双轨录音与回声消除、按发言人回听原话、把会议决定导出成 Markdown 待办。</p></div>
+      <div class="detail"><span>学习价值</span><p>9/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>12-27 更新的 v0.5.3，教师版还能一键生成「家长课后反馈」；完全离线转写不限时长，但跑本地模型占点 CPU，AI 总结要自己配 Key。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/bobobo2026/meeting-scribe" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">02</span>
+    </article>
+<article class="project-card card-3">
+      <div class="card-top"><span class="category">03 / AI知识管理</span><span class="category-en">AI + KNOWLEDGE</span></div>
+      <h2>Cairn：离线能按意思搜笔记的私人知识库</h2>
+      <a class="repo" href="https://github.com/FOAGF/Cairn-knowledge" target="_blank" rel="noopener noreferrer">FOAGF/Cairn-knowledge <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>把 Markdown 笔记和待办放本机，CPU 小模型离线做语义搜索，AI 回答只引用你自己的页面并带出处。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>资料散在几十篇笔记里，只记得大概意思不记得标题，想让 AI 基于自己的资料答话而不是瞎编。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>Win11 下载便携 zip（含模型 273MB，或 lite 113MB）解压运行 cairn.exe；不填 Key 就能关键词+语义搜，要 AI 带出处问答再在设置里配 DeepSeek 等兼容 Key。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>给笔记分组连链接、用 Ctrl+K 按语义找资料、核对 AI 回答的来源并确认它提出的修改。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>12-29 发 v1.3.0，自带每日备份和导入导出、无遥测；作者明说是早期个人项目、暂只支持 Win11/Ubuntu，无 Mac 版，模型许可需接受 Gemma 条款。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/FOAGF/Cairn-knowledge" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">03</span>
+    </article>
+<article class="project-card card-4">
+      <div class="card-top"><span class="category">04 / AI创作与内容</span><span class="category-en">AI + CREATION</span></div>
+      <h2>NBLM2PPTX：把 AI 生成的 PDF 幻灯片变回可编辑 PPT</h2>
+      <a class="repo" href="https://github.com/laihenyi/nblm2pptx" target="_blank" rel="noopener noreferrer">laihenyi/nblm2pptx <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>把 NotebookLM 导出的 PDF 转成保留背景、原生形状和文字层的 PowerPoint，默认全程离线不用 Key。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>用 AI 做了一份好看的幻灯片，导出却是 PDF，想改一句话、换张图就只能重新生成时。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>下载 Win 版 zip（33.7MB）解压运行 NBLM2PPTX.exe，或 Mac 公证版；首次会下约 253MB 本地模型，选一份 NotebookLM PDF 转换即可，无需注册。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>识别可编辑的文本框、表格和卡片、用本地 OCR 还原中文排版、导出真正能改的 PPTX。</p></div>
+      <div class="detail"><span>学习价值</span><p>9/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>356 星、12-10 更新 v0.3.0，默认离线不上传；可选的 Gemini 图层拆分要自配 Key 且按页计费、Windows 上尚未实机验证，日常转换走本地版就够。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/laihenyi/nblm2pptx" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a></div>
+      <span class="card-index">04</span>
+    </article>
+<article class="project-card card-5">
+      <div class="card-top"><span class="category">05 / AI生活实验室</span><span class="category-en">AI + LIFE</span></div>
+      <h2>Petra：拖张分层 PSD 捏出自己的 AI 桌宠</h2>
+      <a class="repo" href="https://github.com/ks-kbl/petra" target="_blank" rel="noopener noreferrer">ks-kbl/petra <span>↗</span></a>
+      <div class="detail"><span>一句话介绍</span><p>Windows 桌面 AI 小助手，把分层 PSD 直接变成会漫游、会眨眼的角色，也能接 Live2D 模型聊天。</p></div>
+      <div class="detail"><span>普通人使用场景</span><p>想有个陪自己干活的小家伙，又不想装 Cubism Editor 学建模，最好自己画的角色也能上台。</p></div>
+      <div class="detail"><span>小白体验步骤</span><p>官网或 Releases 下 Win 安装包（45.6MB）装好，右键桌宠进控制面板；不填 Key 就是纯桌宠，想聊天再在「小助手→API 设置」填自己的模型 Key。</p></div>
+      <div class="detail growth"><span>可以提升</span><p>把 PSD 图层做成 2.5D 动态角色、自定义 AI 人格和工具、用浏览器面板调行为。</p></div>
+      <div class="detail"><span>学习价值</span><p>8/10</p></div>
+      <div class="detail reason"><span>推荐理由</span><p>12-22 更新 v0.4.0，官网 petra.xin 可打开；内置记忆与系统能力调用要自配 Key，macOS 还没有正式发布包，但这套「一张图做桌宠」的思路也是你可以让 AI 帮你搓出来的玩法。</p></div>
+      <div class="actions"><a class="action action-github" href="https://github.com/ks-kbl/petra" target="_blank" rel="noopener noreferrer">看 GitHub <span>↗</span></a><a class="action action-demo" href="https://petra.xin/" target="_blank" rel="noopener noreferrer">试玩 / 体验 <span>↗</span></a></div>
+      <span class="card-index">05</span>
+    </article></section>
+    <footer class="footer"><span>项目来源：GitHub 仓库与 README。简介和上手方式按项目公开资料整理。</span><span>更新于上海时间 2027-01-02</span></footer>
+  </main>
+</body>
+</html>
